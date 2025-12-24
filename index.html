@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ONLINE Store - Premium Fashion E-commerce</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght@300;400;500;600;700;800&family=Allura&family=Pacifico&display=swap"rel="stylesheet">
+
+    <link rel="icon" type="image/x-icon"href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🛒</text></svg>">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <!-- Logo -->
+            <div class="nav-logo">
+                <div class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-bold">ONLINE</span>
+                    <span class="logo-script">Store</span>
+                </div>
+            </div>
+
+            <!-- Desktop Navigation Links -->
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#new-arrivals">New Arrivals</a></li>
+                <li><a href="#offers">Offers</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <!-- Right Side Icons -->
+            <div class="nav-icons">
+                <div class="nav-icon" id="searchIcon">
+                    <i class="fas fa-search"></i>
+                </div>
+                <div class="nav-icon" id="cartIcon">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count">3</span>
+                </div>
+                <div class="nav-icon" id="userIcon">
+                    <i class="fas fa-user"></i>
+                </div>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+
+        <!-- Search Bar -->
+        <div class="search-bar" id="searchBar">
+            <input type="text" placeholder="Search products...">
+            <i class="fas fa-search"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="hero-container">
+            <!-- Left Section -->
+            <div class="hero-left">
+                <div class="order-text">
+                    <div class="order-title">FOR ONLINE ORDER</div>
+                    <div class="order-divider">
+                        <div class="divider-line"></div>
+                        <div class="divider-text">FOR ONLINE ORDER</div>
+                        <div class="divider-line"></div>
+                    </div>
+                </div>
+
+                <div class="discount-text">
+                    <span class="discount-number">30%</span>
+                    <span class="discount-off">OFF</span>
+                </div>
+
+                <div class="website-bar">
+                    <span class="website-url">www.yoursite.com</span>
+                    <i class="fas fa-hand-point-up"></i>
+                </div>
+
+                <div class="address-info">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div class="address-text">
+                        <div class="building-name">BUILDING NAME</div>
+                        <div class="street-address">MAIN ROAD, COUNTRY, 45612</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Center Section - Model Image -->
+
+            <div class="center-section">
+                <div class="model-container">
+                    <!-- White circle -->
+                    <div class="circle-bg"></div>
+
+                    <!-- Model image -->
+                    <img src="images/main.png" alt="Model" class="model-img" />
+                </div>
+            </div>
+            <!-- Right Section -->
+            <div class="hero-right">
+                <div class="social-icons">
+                    <a href="#" class="social-icon">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+
+                <div class="new-arrivals-text">
+                    <div class="arrivals-label">NEW ARRIVALS</div>
+                    <div class="just-for">JUST FOR</div>
+                    <div class="you-text">you</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="categories-section" id="shop">
+        <div class="container">
+            <h2 class="section-title">Shop by Category</h2>
+            <p class="section-subtitle">Discover our curated collections</p>
+
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-image">
+                        <div class="image-placeholder cat-1">
+                            <span>Women's Fashion</span>
+                        </div>
+                    </div>
+                    <div class="category-name">Women's Fashion</div>
+                    <div class="category-count">125 Products</div>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-image">
+                        <div class="image-placeholder cat-2">
+                            <span>Men's Collection</span>
+                        </div>
+                    </div>
+                    <div class="category-name">Men's Collection</div>
+                    <div class="category-count">89 Products</div>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-image">
+                        <div class="image-placeholder cat-3">
+                            <span>Accessories</span>
+                        </div>
+                    </div>
+                    <div class="category-name">Accessories</div>
+                    <div class="category-count">64 Products</div>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-image">
+                        <div class="image-placeholder cat-4">
+                            <span>Footwear</span>
+                        </div>
+                    </div>
+                    <div class="category-name">Footwear</div>
+                    <div class="category-count">47 Products</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Arrivals -->
+    <section class="products-section" id="new-arrivals">
+        <div class="container">
+            <h2 class="section-title">New Arrivals</h2>
+            <p class="section-subtitle">Just landed - fresh from the runway</p>
+
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="image-placeholder prod-1">
+                            <span class="product-badge">New</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Classic Denim Jacket</h3>
+                        <p class="product-description">Premium quality denim with vintage wash</p>
+                        <div class="product-price">
+                            <span class="current-price">$79.99</span>
+                            <span class="original-price">$99.99</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i>
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="image-placeholder prod-2">
+                            <span class="product-badge">New</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Silk Evening Dress</h3>
+                        <p class="product-description">Elegant silk dress for special occasions</p>
+                        <div class="product-price">
+                            <span class="current-price">$129.99</span>
+                            <span class="original-price">$159.99</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i>
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="image-placeholder prod-3">
+                            <span class="product-badge">New</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Leather Crossbody Bag</h3>
+                        <p class="product-description">Genuine leather with multiple compartments</p>
+                        <div class="product-price">
+                            <span class="current-price">$89.99</span>
+                            <span class="original-price">$119.99</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i>
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="image-placeholder prod-4">
+                            <span class="product-badge">New</span>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Running Sneakers</h3>
+                        <p class="product-description">Lightweight sneakers with premium comfort</p>
+                        <div class="product-price">
+                            <span class="current-price">$69.99</span>
+                            <span class="original-price">$89.99</span>
+                        </div>
+                        <button class="add-to-cart">
+                            <i class="fas fa-shopping-cart"></i>
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="view-all">
+                <a href="#" class="view-all-btn">View All Products <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offer Banner -->
+    <section class="offer-banner" id="offers">
+        <div class="container">
+            <div class="offer-content">
+                <h2 class="offer-title">Limited Time Offer</h2>
+                <p class="offer-text">Get an extra 20% off on all new arrivals. Use code: <span
+                        class="offer-code">NEW20</span></p>
+                <div class="offer-timer">
+                    <div class="timer-item">
+                        <span class="timer-number" id="days">02</span>
+                        <span class="timer-label">Days</span>
+                    </div>
+                    <div class="timer-item">
+                        <span class="timer-number" id="hours">12</span>
+                        <span class="timer-label">Hours</span>
+                    </div>
+                    <div class="timer-item">
+                        <span class="timer-number" id="minutes">45</span>
+                        <span class="timer-label">Minutes</span>
+                    </div>
+                    <div class="timer-item">
+                        <span class="timer-number" id="seconds">30</span>
+                        <span class="timer-label">Seconds</span>
+                    </div>
+                </div>
+                <button class="offer-btn">Shop Now & Save</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="features-section">
+        <div class="container">
+            <h2 class="section-title">Why Choose Us</h2>
+            <p class="section-subtitle">Experience premium shopping with these benefits</p>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shipping-fast"></i>
+                    </div>
+                    <h3 class="feature-title">Free Delivery</h3>
+                    <p class="feature-description">Free shipping on all orders over $50. Fast delivery worldwide.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="feature-title">Secure Payment</h3>
+                    <p class="feature-description">100% secure payment processing with SSL encryption.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3 class="feature-title">Premium Quality</h3>
+                    <p class="feature-description">Curated selection of high-quality, premium products.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3 class="feature-title">24/7 Support</h3>
+                    <p class="feature-description">Round-the-clock customer support for all your queries.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2 class="newsletter-title">Stay Updated</h2>
+                <p class="newsletter-text">Subscribe to our newsletter and get 15% off your first order</p>
+
+                <form class="newsletter-form" id="newsletterForm">
+                    <div class="form-group">
+                        <input type="email" placeholder="Enter your email address" required>
+                        <button type="submit" class="subscribe-btn">Subscribe</button>
+                    </div>
+                    <div class="form-note">
+                        <i class="fas fa-lock"></i>
+                        <span>Your information is 100% secure. We don't share details.</span>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Brand Column -->
+                <div class="footer-column brand-column">
+                    <div class="footer-logo">
+                        <div class="cart-icon">
+                            <i class="fas fa-shopping-cart"></i>
+                        </div>
+                        <div class="logo-text">
+                            <span class="logo-bold">ONLINE</span>
+                            <span class="logo-script">Store</span>
+                        </div>
+                    </div>
+                    <p class="footer-description">
+                        Premium fashion e-commerce offering curated collections of the latest trends. Quality, style,
+                        and comfort combined.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links Column -->
+                <div class="footer-column">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#shop">Shop</a></li>
+                        <li><a href="#new-arrivals">New Arrivals</a></li>
+                        <li><a href="#offers">Special Offers</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Customer Support Column -->
+                <div class="footer-column">
+                    <h3 class="footer-title">Customer Support</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Returns & Exchanges</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info Column -->
+                <div class="footer-column">
+                    <h3 class="footer-title">Contact Info</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>BUILDING NAME, MAIN ROAD, COUNTRY, 45612</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@onlinestore.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-amex"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-cc-apple-pay"></i>
+                </div>
+                <div class="copyright">
+                    © 2025 ONLINE Store. All Rights Reserved. | Designed with <i class="fas fa-heart"></i> for fashion
+                    lovers
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,509 @@
+Brew & Co. | Premium Coffee Delivered Fresh
+
+<!-- GSAP CDN -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/TextPlugin.min.js"></script>
+
+<!-- Google Font -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+
+<!-- ===== Header / Navbar ===== -->
+container = no content
+navbar = no content
+
+logo = Brew & Co.
+
+nav-links = no content
+
+hamburger = no content
+fas fa-bars = no content
+
+
+logo = Brew & Co.
+nav-links = Home / Products / Featured / About Coffee / Brew Guide / Reviews / Contact
+hamburger = no content
+
+
+<!-- ===== Hero Section ===== -->
+
+hero = no content
+container = no content
+
+hero-content = no content
+
+hero-text = Fresh Coffee Delivered Daily | Experience the perfect cup with our premium, ethically-sourced coffee beans. Each batch is carefully roasted to highlight unique flavor profiles and delivered fresh to your door.
+btn = Shop Coffee
+
+hero-image = no content
+
+<!-- ===== Products Section ===== -->
+
+products = no content
+container = no content
+
+products-grid = no content
+
+product-card = no content
+product-img = no content
+product-name = product name
+product-desc = product description
+product-meta = no content
+product-weight = 250g / 500g
+product-price = ₹399 / ₹449 / ₹429 / ₹499 / ₹599 / ₹379 / ₹459 / ₹479
+
+add-to-cart = Add to Cart
+fas fa-shopping-cart = no content
+
+
+Section heading = Our Premium Coffee Selection
+Section description = Each coffee is sourced from sustainable farms and roasted to perfection. Choose from our selection of premium blends and single-origin beans.
+
+
+product-name = Espresso Roast
+product-desc = Dark, rich roast with notes of dark chocolate and caramel. Perfect for espresso or strong black coffee.
+
+product-name = Dark Roast
+product-desc = Bold and intense with smoky undertones. Low acidity with a smooth, lingering finish.
+
+product-name = Medium Roast
+product-desc = Well-balanced with notes of nuts and milk chocolate. Our most versatile roast.
+
+product-name = Cold Brew Blend
+product-desc = Smooth, low-acidity blend specifically crafted for cold brewing methods.
+
+product-name = Arabica Premium
+product-desc = High-quality Arabica beans with floral and citrus notes. Single-origin from Ethiopia.
+
+product-name = House Blend
+product-desc = Our signature blend with chocolate and caramel notes. Consistent and balanced flavor.
+
+product-name = Caramel Coffee
+product-desc = Smooth medium roast with natural caramel undertones. Sweet and aromatic.
+
+product-name = Hazelnut Coffee
+product-desc = Aromatic blend with subtle hazelnut flavor notes. Perfect for a comforting cup.
+
+
+<!-- ===== Product Details Section ===== -->
+
+product-details = no content
+container = no content
+
+detail-container = no content
+detail-image = no content
+detail-info = no content
+
+detail-price = ₹549
+
+detail-meta = no content
+detail-tag = Light Roast / Ethiopia Origin / 250g / 500g / Washed Process
+
+btn = Add to Cart
+
+
+Section heading = Featured Coffee of the Month
+Product name = Ethiopian Yirgacheffe
+
+Product description = Experience the birthplace of coffee with our Ethiopian Yirgacheffe single-origin beans. Grown at high altitudes in the Sidamo region, these beans offer a bright, complex flavor profile with notes of citrus, jasmine, and bergamot.
+
+Tasting Notes = Lemon zest, floral jasmine, black tea, with a clean, crisp finish.
+
+
+
+product-details = no content
+detail-price = ₹549
+detail-tag = Light Roast / Ethiopia Origin / 250g / 500g / Washed Process
+btn = Add to Cart
+
+
+<!-- ===== About Coffee Section ===== -->
+
+about = no content
+container = no content
+
+about-content = no content
+about-image = no content
+about-text = no content
+
+btn = Explore Our Coffee
+
+
+Section heading = About Our Coffee
+
+Paragraph 1 = Coffee is more than just a beverage - it's a journey from seed to cup. At Brew & Co., we're passionate about every step of this journey. We work directly with farmers who practice sustainable agriculture, ensuring fair compensation and environmental stewardship.
+
+Paragraph 2 = Our roasting process is both an art and a science. We use state-of-the-art equipment to precisely control temperature and time, bringing out the unique characteristics of each bean. Whether it's a light roast that highlights floral notes or a dark roast with chocolate undertones, we roast to perfection.
+
+Paragraph 3 = Freshness is paramount. Coffee begins to lose its complex flavors soon after roasting. That's why we roast in small batches and ship immediately. When you receive our coffee, it's at peak freshness, ready to deliver an exceptional cup every time.
+
+
+
+about = no content
+about-text = About Our Coffee
+btn = Explore Our Coffee
+
+
+<!-- ===== Brew Guide Section ===== -->
+
+brew-guide = no content
+container = no content
+
+guide-steps = no content
+step-card = no content
+step-icon = no content
+
+
+Section heading = The Perfect Brew Guide
+
+Section description = Master the art of coffee brewing with our simple 4-step guide. Great coffee starts with proper technique.
+
+
+h3 = Choose Beans
+p = Select freshly roasted beans based on your flavor preference. Store in an airtight container away from light and moisture.
+
+
+h3 = Grind Fresh
+p = Grind beans just before brewing. Use a burr grinder for consistent particle size. Adjust grind based on your brewing method.
+
+
+h3 = Brew Properly
+p = Use filtered water at 195-205°F (90-96°C). Maintain proper coffee-to-water ratio (usually 1:15 to 1:18).
+
+
+h3 = Enjoy Coffee
+p = Serve immediately in a pre-warmed cup. Savor the aroma first, then taste the flavor notes. Enjoy within 30 minutes for best experience.
+
+
+brew-guide = The Perfect Brew Guide
+step-card = Choose Beans | Grind Fresh | Brew Properly | Enjoy Coffee
+
+
+<!-- ===== Reviews Section ===== -->
+
+reviews = no content
+container = no content
+reviews-grid = no content
+review-card = no content
+review-header = no content
+review-rating = no content
+
+
+Section heading = What Our Customers Say
+
+Section description = Real feedback from coffee lovers who've experienced the Brew & Co. difference.
+
+
+reviewer-name = Rahul Sharma
+review-text = "The Ethiopian Yirgacheffe is exceptional! The floral notes and clean finish are unlike any coffee I've tried. Brew & Co. has ruined other coffee for me - in the best way possible!"
+rating = 5 star
+
+
+reviewer-name = Priya Patel
+review-text = "I've been subscribing to the Cold Brew Blend for 6 months now. It's consistently excellent and makes the perfect iced coffee. The subscription service is convenient and reliable."
+rating = 4.5 star
+
+
+reviewer-name = Anil Kumar
+review-text = "As a coffee enthusiast, I appreciate the transparency about sourcing and roast dates. The House Blend is my daily driver - balanced, flavorful, and always fresh. Highly recommended!"
+rating = 5 star
+
+
+reviews = What Our Customers Say
+review-card = Rahul Sharma | Priya Patel | Anil Kumar
+
+
+ <!-- ===== Footer ===== -->
+
+ footer = no content
+container = no content
+footer-content = no content
+footer-about = no content
+social-icons = no content
+footer-links = no content
+footer-contact = no content
+copyright = no content
+
+
+footer-logo = Brew & Co.
+
+footer-about-text = Premium coffee beans sourced from sustainable farms around the world. Freshly roasted and delivered to your door.
+
+
+social-icon (instagram) = icon only
+social-icon (facebook) = icon only
+social-icon (twitter) = icon only
+social-icon (pinterest) = icon only
+
+
+footer-links-title = Quick Links
+
+footer-link-home = Home
+footer-link-products = Products
+footer-link-featured = Featured
+footer-link-about = About Coffee
+footer-link-brew-guide = Brew Guide
+footer-link-reviews = Reviews
+
+
+footer-contact-title = Contact Us
+
+contact-address = 123 Coffee Street, Bangalore
+contact-phone = +91 98765 43210
+contact-email = hello@brewandco.com
+contact-time = Mon-Sat: 9AM - 6PM
+
+
+copyright-text = © 2023 Brew & Co. All rights reserved. | Fresh coffee delivered daily.
+
+
+
+
+.cat-1 {
+  background: linear-gradient(135deg, #ffccd5, #ffb3c6);
+}
+
+.cat-2 {
+  background: linear-gradient(135deg, #b5e6ff, #8fd3ff);
+}
+
+.cat-3 {
+  background: linear-gradient(135deg, #d8b4fe, #c084fc);
+}
+
+.cat-4 {
+  background: linear-gradient(135deg, #a3e4d7, #76d7c4);
+}
+
+
+.prod-1 {
+  background: linear-gradient(135deg, #e0e0e0, #bdbdbd);
+}
+
+.prod-2 {
+  background: linear-gradient(135deg, #ffd6e7, #ffb8d9);
+}
+
+.prod-3 {
+  background: linear-gradient(135deg, #d1c4e9, #b39ddb);
+}
+
+.prod-4 {
+  background: linear-gradient(135deg, #c8e6c9, #a5d6a7);
+}
+
+
+
+
+document.querySelectorAll('.add-to-cart').forEach(button => {
+        button.addEventListener('click', function () {
+            const productName = this.closest('.product-card').querySelector('.product-name').textContent;
+            const productPrice = this.closest('.product-card').querySelector('.product-price').textContent;
+
+            // Visual feedback
+            const originalText = this.innerHTML;
+            this.innerHTML = '<i class="fas fa-check"></i> Added!';
+            this.style.backgroundColor = '#28a745';
+
+            // GSAP animation for button feedback
+            gsap.to(this, {
+                scale: 1.1,
+                duration: 0.2,
+                yoyo: true,
+                repeat: 1
+            });
+
+            setTimeout(() => {
+                this.innerHTML = originalText;
+                this.style.backgroundColor = '';
+            }, 1500);
+
+            console.log(`Added ${productName} (${productPrice}) to cart`);
+        });
+    });
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// GSAP Animations
+function initAnimations() {
+    // Register plugins
+    gsap.registerPlugin(ScrollTrigger, TextPlugin);
+
+    // Hero section animation
+    const heroTl = gsap.timeline();
+    heroTl
+        .from('.hero-text h1', {
+            duration: 1,
+            y: 50,
+            opacity: 0,
+            ease: 'power3.out'
+        })
+        .from('.hero-text p', {
+            duration: 0.8,
+            y: 30,
+            opacity: 0,
+            delay: 0.2
+        }, '-=0.4')
+        .from('.hero-text .btn', {
+            duration: 0.6,
+            y: 20,
+            opacity: 0
+        }, '-=0.3')
+        .from('.hero-image', {
+            duration: 1.2,
+            x: 50,
+            opacity: 0,
+            ease: 'power3.out'
+        }, '-=0.8');
+
+    // Product cards animation
+    gsap.utils.toArray('.product-card').forEach((card, i) => {
+        gsap.from(card, {
+            scrollTrigger: {
+                trigger: card,
+                start: 'top 85%',
+                toggleActions: 'play none none none',
+                once: true
+            },
+            y: 50,
+            opacity: 0,
+            duration: 0.6,
+            delay: i * 0.1,
+            ease: 'power2.out'
+        });
+    });
+
+    // Product details animation
+    gsap.from('.detail-image', {
+        scrollTrigger: {
+            trigger: '.product-details',
+            start: 'top 75%',
+            toggleActions: 'play none none none',
+            once: true
+        },
+        x: -50,
+        opacity: 0,
+        duration: 0.8
+    });
+
+    gsap.from('.detail-info', {
+        scrollTrigger: {
+            trigger: '.product-details',
+            start: 'top 75%',
+            toggleActions: 'play none none none',
+            once: true
+        },
+        x: 50,
+        opacity: 0,
+        duration: 0.8,
+        delay: 0.2
+    });
+
+    // About section text animation
+    const aboutParagraphs = document.querySelectorAll('.about-text p');
+    gsap.from(aboutParagraphs, {
+        scrollTrigger: {
+            trigger: '.about',
+            start: 'top 75%',
+            toggleActions: 'play none none none',
+            once: true
+        },
+        y: 30,
+        opacity: 0,
+        stagger: 0.2,
+        duration: 0.6
+    });
+
+    gsap.from('.about-image', {
+        scrollTrigger: {
+            trigger: '.about',
+            start: 'top 75%',
+            toggleActions: 'play none none none',
+            once: true
+        },
+        x: -50,
+        opacity: 0,
+        duration: 0.8
+    });
+
+    // Brew guide step animations
+    gsap.utils.toArray('.step-card').forEach((card, i) => {
+        gsap.from(card, {
+            scrollTrigger: {
+                trigger: '.brew-guide',
+                start: 'top 80%',
+                toggleActions: 'play none none none',
+                once: true
+            },
+            y: 40,
+            opacity: 0,
+            duration: 0.6,
+            delay: i * 0.15
+        });
+    });
+
+    // Reviews animation
+    gsap.utils.toArray('.review-card').forEach((card, i) => {
+        gsap.from(card, {
+            scrollTrigger: {
+                trigger: '.reviews',
+                start: 'top 80%',
+                toggleActions: 'play none none none',
+                once: true
+            },
+            y: 40,
+            opacity: 0,
+            duration: 0.6,
+            delay: i * 0.2
+        });
+    });
+
+    // Footer animation
+    gsap.from('.footer-content', {
+        scrollTrigger: {
+            trigger: 'footer',
+            start: 'top 85%',
+            toggleActions: 'play none none none',
+            once: true
+        },
+        y: 50,
+        opacity: 0,
+        duration: 0.8
+    });
+
+    // Navbar scroll effect
+    window.addEventListener('scroll', function () {
+        const header = document.querySelector('header');
+        if (window.scrollY > 50) {
+            header.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.1)';
+        } else {
+            header.style.boxShadow = '0 2px 20px rgba(0, 0, 0, 0.05)';
+        }
+    });
+}
+
+
+
+
+
+
+
+
+
+
+
